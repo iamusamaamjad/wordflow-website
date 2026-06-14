@@ -1,0 +1,147 @@
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wordflow AI dashboard showing clinic appointment bookings, doctor availability, and patient call management">
+  <defs>
+    <linearGradient id="gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
+    <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    <clipPath id="cw"><rect width="900" height="520" rx="12"/></clipPath>
+  </defs>
+
+  <rect width="900" height="520" rx="12" fill="#0f172a" clip-path="url(#cw)"/>
+  <rect width="900" height="36" fill="#1e293b"/>
+  <circle cx="16" cy="18" r="5" fill="#ef4444"/>
+  <circle cx="32" cy="18" r="5" fill="#f59e0b"/>
+  <circle cx="48" cy="18" r="5" fill="#22c55e"/>
+  <rect x="150" y="8" width="600" height="20" rx="4" fill="#0f172a"/>
+  <text x="450" y="22" font-family="system-ui,sans-serif" font-size="10" fill="#64748b" text-anchor="middle">app.wordflow.site/clinic-dashboard</text>
+
+  <rect x="0" y="36" width="168" height="484" fill="#1e293b"/>
+  <rect x="10" y="48" width="148" height="30" rx="7" fill="#0ea5e9"/>
+  <text x="84" y="68" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">🏥 Clinic Agent</text>
+  <rect x="6" y="90" width="156" height="28" rx="5" fill="rgba(14,165,233,0.25)"/>
+  <text x="22" y="108" font-family="system-ui,sans-serif" font-size="11" fill="#7dd3fc">📊  Overview</text>
+  <text x="20" y="136" font-family="system-ui,sans-serif" font-size="11" fill="#475569">📅  Appointments</text>
+  <text x="20" y="164" font-family="system-ui,sans-serif" font-size="11" fill="#475569">👨‍⚕️  Doctors</text>
+  <text x="20" y="192" font-family="system-ui,sans-serif" font-size="11" fill="#475569">📞  Patient Calls</text>
+  <text x="20" y="220" font-family="system-ui,sans-serif" font-size="11" fill="#475569">💬  WhatsApp</text>
+  <text x="20" y="248" font-family="system-ui,sans-serif" font-size="11" fill="#475569">🔔  Reminders</text>
+
+  <rect x="168" y="36" width="732" height="484" fill="#0f172a"/>
+
+  <text x="188" y="62" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Clinic Appointment Dashboard</text>
+  <text x="188" y="78" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Today: 23 Apr 2025 · 3 doctors on schedule · AI handling all patient calls 24/7</text>
+
+  <!-- Stats -->
+  <rect x="188" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="204" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">APPOINTMENTS TODAY</text>
+  <text x="204" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">64</text>
+  <text x="204" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ 18% vs last week</text>
+
+  <rect x="354" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="370" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">NO-SHOWS PREVENTED</text>
+  <text x="370" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">12</text>
+  <text x="370" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">Auto reminders sent</text>
+
+  <rect x="520" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="536" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">CALLS ANSWERED</text>
+  <text x="536" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">147</text>
+  <text x="536" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">0 missed calls</text>
+
+  <rect x="686" y="90" width="174" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="702" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">PATIENT SATISFACTION</text>
+  <text x="702" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">98.2%</text>
+  <text x="702" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#f59e0b">⭐ Excellent</text>
+
+  <!-- Today's schedule -->
+  <rect x="188" y="172" width="412" height="310" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="196" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Today's Appointments (AI Booked)</text>
+
+  <rect x="188" y="204" width="412" height="24" fill="#0f172a"/>
+  <text x="206" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">TIME</text>
+  <text x="270" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">PATIENT</text>
+  <text x="410" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">DOCTOR</text>
+  <text x="530" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">STATUS</text>
+
+  <line x1="188" y1="228" x2="600" y2="228" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">09:00</text>
+  <text x="270" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Nour Al-Hamad</text>
+  <text x="410" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Patel</text>
+  <rect x="528" y="234" width="56" height="16" rx="8" fill="rgba(34,197,94,0.2)"/>
+  <text x="556" y="246" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Done</text>
+
+  <line x1="188" y1="256" x2="600" y2="256" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">09:30</text>
+  <text x="270" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">James Wilson</text>
+  <text x="410" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Ahmed</text>
+  <rect x="528" y="262" width="56" height="16" rx="8" fill="rgba(34,197,94,0.2)"/>
+  <text x="556" y="274" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Done</text>
+
+  <line x1="188" y1="284" x2="600" y2="284" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">10:00</text>
+  <text x="270" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Mei Lin Chen</text>
+  <text x="410" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Patel</text>
+  <rect x="528" y="290" width="56" height="16" rx="8" fill="rgba(14,165,233,0.2)"/>
+  <text x="556" y="302" font-family="system-ui,sans-serif" font-size="9" fill="#0ea5e9" text-anchor="middle">Now</text>
+
+  <line x1="188" y1="312" x2="600" y2="312" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">10:30</text>
+  <text x="270" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Omar Khalid</text>
+  <text x="410" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Al-Farsi</text>
+  <rect x="528" y="318" width="56" height="16" rx="8" fill="rgba(124,58,237,0.2)"/>
+  <text x="556" y="330" font-family="system-ui,sans-serif" font-size="9" fill="#a78bfa" text-anchor="middle">Upcoming</text>
+
+  <line x1="188" y1="340" x2="600" y2="340" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">11:00</text>
+  <text x="270" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Sara Johnson</text>
+  <text x="410" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Ahmed</text>
+  <rect x="528" y="346" width="56" height="16" rx="8" fill="rgba(124,58,237,0.2)"/>
+  <text x="556" y="358" font-family="system-ui,sans-serif" font-size="9" fill="#a78bfa" text-anchor="middle">Upcoming</text>
+
+  <line x1="188" y1="368" x2="600" y2="368" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">11:30</text>
+  <text x="270" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Raj Sharma</text>
+  <text x="410" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Dr. Patel</text>
+  <rect x="528" y="374" width="56" height="16" rx="8" fill="rgba(124,58,237,0.2)"/>
+  <text x="556" y="386" font-family="system-ui,sans-serif" font-size="9" fill="#a78bfa" text-anchor="middle">Upcoming</text>
+
+  <text x="206" y="460" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">+46 more appointments today · All auto-booked by AI · 12 reminders sent</text>
+
+  <!-- Doctor availability + call stats -->
+  <rect x="612" y="172" width="248" height="148" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="630" y="196" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Doctor Availability</text>
+
+  <rect x="630" y="206" width="210" height="36" rx="7" fill="#0f172a"/>
+  <text x="648" y="220" font-family="system-ui,sans-serif" font-size="11" fill="#e2e8f0">Dr. Patel</text>
+  <rect x="756" y="210" width="56" height="20" rx="10" fill="rgba(14,165,233,0.25)"/>
+  <text x="784" y="224" font-family="system-ui,sans-serif" font-size="9" fill="#0ea5e9" text-anchor="middle">In Consult</text>
+  <text x="648" y="236" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">Next slot: 10:30 AM</text>
+
+  <rect x="630" y="248" width="210" height="36" rx="7" fill="#0f172a"/>
+  <text x="648" y="262" font-family="system-ui,sans-serif" font-size="11" fill="#e2e8f0">Dr. Ahmed</text>
+  <rect x="756" y="252" width="56" height="20" rx="10" fill="rgba(34,197,94,0.25)"/>
+  <text x="784" y="266" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Available</text>
+  <text x="648" y="278" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">Next slot: 09:30 AM</text>
+
+  <rect x="630" y="290" width="210" height="36" rx="7" fill="#0f172a"/>
+  <text x="648" y="304" font-family="system-ui,sans-serif" font-size="11" fill="#e2e8f0">Dr. Al-Farsi</text>
+  <rect x="756" y="294" width="56" height="20" rx="10" fill="rgba(34,197,94,0.25)"/>
+  <text x="784" y="308" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Available</text>
+  <text x="648" y="318" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">Next slot: 10:00 AM</text>
+
+  <!-- Call stats -->
+  <rect x="612" y="332" width="248" height="150" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="630" y="356" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Call Handling Today</text>
+
+  <text x="630" y="380" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Appointments booked by AI</text>
+  <text x="848" y="380" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="end">64</text>
+  <text x="630" y="402" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">FAQs answered automatically</text>
+  <text x="848" y="402" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#0ea5e9" text-anchor="end">83</text>
+  <text x="630" y="424" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Calls missed</text>
+  <text x="848" y="424" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="end">0</text>
+  <text x="630" y="446" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Staff hours saved today</text>
+  <text x="848" y="446" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#a78bfa" text-anchor="end">4.2 hrs</text>
+  <text x="630" y="468" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">No-shows prevented</text>
+  <text x="848" y="468" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="end">12</text>
+
+  <rect x="188" y="494" width="672" height="20" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="206" cy="504" r="4" fill="#22c55e"/>
+  <text x="218" y="508" font-family="system-ui,sans-serif" font-size="9" fill="#94a3b8">AI Agent Online · 147 calls answered today · 0 missed · Powered by Wordflow AI</text>
+</svg>

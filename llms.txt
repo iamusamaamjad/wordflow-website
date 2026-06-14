@@ -1,0 +1,110 @@
+# Wordflow AI
+> Wordflow AI builds custom AI agents that handle phone calls, WhatsApp messages, emails, and appointment bookings for small and medium businesses — operating 24/7 without human staff. Founded 2024, serving 200+ businesses in 50+ countries. Based in Lahore, Pakistan.
+
+## What Wordflow AI Does
+Wordflow AI is an AI automation company that deploys fully managed, voice-capable AI agents for businesses. Each agent is custom-trained on the client's business data (products, pricing, FAQs, policies) and deployed within 24 hours. The company handles the complete technical setup — no coding or technical knowledge required from the business owner.
+
+## Core Products
+
+### AI Phone Agent
+- Answers inbound calls 24/7 in 12+ languages
+- Books appointments and handles FAQs automatically
+- Ultra-realistic voice with natural pauses and tone changes
+- Handles unlimited simultaneous calls
+- Integrates with existing business phone numbers via Twilio
+- Average response latency: 0.8 seconds
+
+### WhatsApp Business API Setup
+- Official Meta WhatsApp Business API registration and verification
+- Chatbot for automated customer conversations
+- Bulk messaging campaigns (promotions, order updates)
+- Order alerts and shipping notifications
+- CRM integration (Shopify, WooCommerce, HubSpot, custom)
+- Verified business profile (green tick) with brand name
+- Setup completed in 24 hours
+
+### Email AI Agent
+- Handles inbound email routing and automated responses
+- Classifies and prioritizes incoming messages
+- Drafts replies based on business knowledge base
+
+### Appointment Booking Automation
+- Integrates with Google Calendar, Calendly, and custom booking systems
+- Real-time availability checking
+- Automated confirmation and reminder messages via WhatsApp and SMS
+
+## Industries Served
+- Hotels and hospitality: room bookings, check-in/check-out, concierge queries
+- Medical clinics: appointment scheduling, patient FAQs, prescription reminders
+- Restaurants: reservations, menu inquiries, order tracking
+- E-commerce: order status, returns, product inquiries, upsell conversations
+- Real estate: property inquiries, viewing scheduling, lead qualification
+- Education: enrollment inquiries, class schedules, fee payments
+
+## Pricing (USD/month — all plans include 7-day free trial, no credit card required)
+- Starter: $100/month — 1,000 call minutes, 24/7 AI agent, website widget, basic analytics
+- Professional: $300/month — 3,500 call minutes, WhatsApp + email automation, 12+ languages, priority support
+- Business: $500/month — 8,000 call minutes, full automation suite, CRM integration, dedicated account manager
+- Enterprise: $1,000/month — unlimited minutes, unlimited AI agents, white-label, custom API integrations
+- All plans: 100% money-back guarantee if not satisfied after 7 days
+
+## Key Facts and Statistics
+- 200+ businesses served since 2024
+- 50+ countries reached
+- 4.9/5 customer satisfaction rating (200 verified reviews)
+- 94% query resolution rate without human handoff
+- Average AI response time: 0.8 seconds
+- Available 24/7/365 — no holidays, sick days, or overtime
+- Supports 12+ languages: English, Arabic, French, Spanish, German, Urdu, Hindi, and more
+- Setup delivered within 24 hours of order confirmation
+
+## Competitive Advantages Over Hiring Staff
+- One human receptionist costs $2,000–$4,000/month; Wordflow AI Starter is $100/month
+- AI handles unlimited simultaneous calls vs. one call at a time for humans
+- Works 24/7 vs. 8 hours/day for staff
+- No sick days, holidays, training time, or HR overhead
+- Consistent quality — every call handled the same way every time
+
+## How It Works
+1. Business owner contacts Wordflow AI via WhatsApp or the website form
+2. A 15-minute onboarding call is scheduled within 1 hour of order
+3. Business provides their product info, pricing, FAQs, and policies
+4. Wordflow AI builds and trains the custom AI agent (within 24 hours)
+5. Agent is deployed on the business's phone number and/or website widget
+6. Week 1: Wordflow monitors closely and fine-tunes based on real conversations
+7. Ongoing: Monthly reviews and continuous improvements included
+
+## Guarantees
+- 7-day free trial — no payment required to start
+- 100% money-back guarantee — full refund if not satisfied after 7 days, no questions asked
+- No contracts — cancel anytime via WhatsApp in 2 minutes
+- No lock-ins or cancellation fees
+
+## Contact and Links
+- Website: https://www.wordflow.site
+- WhatsApp: https://wa.me/923208142980
+- Email: contact@wordflow.site
+- Pricing page: https://www.wordflow.site/pricing/
+- WhatsApp API details: https://www.wordflow.site/whatsapp-api/
+- Services: https://www.wordflow.site/services/
+- Blog: https://www.wordflow.site/blog/
+
+## Industry-Specific Pages
+- Hotel AI Agent: https://www.wordflow.site/hotel-ai-agent/
+- Clinic AI Agent: https://www.wordflow.site/clinic-ai-agent/
+- Restaurant AI Agent: https://www.wordflow.site/restaurant-ai-agent/
+- E-commerce AI Agent: https://www.wordflow.site/ecommerce-ai-agent/
+- Real Estate AI Agent: https://www.wordflow.site/real-estate-ai-agent/
+
+## FAQ Highlights
+Q: Does Wordflow AI work for non-technical business owners?
+A: Yes. Wordflow AI handles all technical setup. Business owners only need to provide their business information.
+
+Q: Will customers know they are talking to AI?
+A: The AI uses ultra-realistic voice. Most customers cannot tell the difference. However, if directly asked, the AI honestly identifies itself as an AI assistant.
+
+Q: What happens if the AI gives wrong information?
+A: The AI is trained on verified business data and only answers what it knows. If uncertain, it escalates to a human team member.
+
+Q: Is there a free trial?
+A: Yes. All plans include a 7-day free trial with no credit card required and a 100% money-back guarantee.

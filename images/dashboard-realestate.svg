@@ -1,0 +1,145 @@
+<svg width="900" height="520" viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wordflow AI dashboard showing real estate property inquiries, lead qualification, and showing scheduling automated by AI agent">
+  <defs>
+    <linearGradient id="gC" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
+    <clipPath id="cw"><rect width="900" height="520" rx="12"/></clipPath>
+  </defs>
+
+  <rect width="900" height="520" rx="12" fill="#0f172a" clip-path="url(#cw)"/>
+  <rect width="900" height="36" fill="#1e293b"/>
+  <circle cx="16" cy="18" r="5" fill="#ef4444"/>
+  <circle cx="32" cy="18" r="5" fill="#f59e0b"/>
+  <circle cx="48" cy="18" r="5" fill="#22c55e"/>
+  <rect x="150" y="8" width="600" height="20" rx="4" fill="#0f172a"/>
+  <text x="450" y="22" font-family="system-ui,sans-serif" font-size="10" fill="#64748b" text-anchor="middle">app.wordflow.site/realestate-dashboard</text>
+
+  <rect x="0" y="36" width="168" height="484" fill="#1e293b"/>
+  <rect x="10" y="48" width="148" height="30" rx="7" fill="url(#gC)"/>
+  <text x="84" y="68" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">🏠 Realty Agent</text>
+  <rect x="6" y="90" width="156" height="28" rx="5" fill="rgba(6,182,212,0.2)"/>
+  <text x="22" y="108" font-family="system-ui,sans-serif" font-size="11" fill="#67e8f9">📊  Overview</text>
+  <text x="20" y="136" font-family="system-ui,sans-serif" font-size="11" fill="#475569">🏘️  Properties</text>
+  <text x="20" y="164" font-family="system-ui,sans-serif" font-size="11" fill="#475569">👥  Leads</text>
+  <text x="20" y="192" font-family="system-ui,sans-serif" font-size="11" fill="#475569">📞  Inquiries</text>
+  <text x="20" y="220" font-family="system-ui,sans-serif" font-size="11" fill="#475569">📅  Showings</text>
+  <text x="20" y="248" font-family="system-ui,sans-serif" font-size="11" fill="#475569">📈  Pipeline</text>
+
+  <rect x="168" y="36" width="732" height="484" fill="#0f172a"/>
+
+  <text x="188" y="62" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Real Estate AI Dashboard</text>
+  <text x="188" y="78" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Today: 23 Apr 2025 · AI qualifying all leads automatically · 0 missed inquiries</text>
+
+  <rect x="188" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="204" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">INQUIRIES HANDLED</text>
+  <text x="204" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">74</text>
+  <text x="204" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ 25% this week</text>
+
+  <rect x="354" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="370" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">SHOWINGS SCHEDULED</text>
+  <text x="370" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">18</text>
+  <text x="370" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">Auto-booked by AI</text>
+
+  <rect x="520" y="90" width="154" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="536" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">LEADS QUALIFIED</text>
+  <text x="536" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">31</text>
+  <text x="536" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">↑ 42% conversion</text>
+
+  <rect x="686" y="90" width="174" height="68" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="702" y="108" font-family="system-ui,sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">PIPELINE VALUE</text>
+  <text x="702" y="134" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">$2.4M</text>
+  <text x="702" y="150" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e">Active opportunities</text>
+
+  <!-- Recent inquiries -->
+  <rect x="188" y="172" width="416" height="298" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="196" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Recent Property Inquiries (AI Handled)</text>
+
+  <rect x="188" y="204" width="416" height="24" fill="#0f172a"/>
+  <text x="206" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">LEAD</text>
+  <text x="296" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">PROPERTY</text>
+  <text x="416" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">BUDGET</text>
+  <text x="500" y="220" font-family="system-ui,sans-serif" font-size="9" fill="#64748b">STATUS</text>
+
+  <line x1="188" y1="228" x2="604" y2="228" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Ahmed Al-Mansoor</text>
+  <text x="296" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">3BR Villa, Dubai</text>
+  <text x="416" y="244" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$850K</text>
+  <rect x="492" y="234" width="68" height="16" rx="8" fill="rgba(34,197,94,0.2)"/>
+  <text x="526" y="246" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Qualified</text>
+
+  <line x1="188" y1="256" x2="604" y2="256" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Jennifer Smith</text>
+  <text x="296" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">2BR Apt, London</text>
+  <text x="416" y="272" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$420K</text>
+  <rect x="492" y="262" width="68" height="16" rx="8" fill="rgba(6,182,212,0.2)"/>
+  <text x="526" y="274" font-family="system-ui,sans-serif" font-size="9" fill="#06b6d4" text-anchor="middle">Showing Set</text>
+
+  <line x1="188" y1="284" x2="604" y2="284" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Carlos Herrera</text>
+  <text x="296" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">4BR House, Miami</text>
+  <text x="416" y="300" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$1.2M</text>
+  <rect x="492" y="290" width="68" height="16" rx="8" fill="rgba(34,197,94,0.2)"/>
+  <text x="526" y="302" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Qualified</text>
+
+  <line x1="188" y1="312" x2="604" y2="312" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Priya Nair</text>
+  <text x="296" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Studio, Singapore</text>
+  <text x="416" y="328" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$280K</text>
+  <rect x="492" y="318" width="68" height="16" rx="8" fill="rgba(14,165,233,0.2)"/>
+  <text x="526" y="330" font-family="system-ui,sans-serif" font-size="9" fill="#0ea5e9" text-anchor="middle">Nurturing</text>
+
+  <line x1="188" y1="340" x2="604" y2="340" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Marcus Johnson</text>
+  <text x="296" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Penthouse, NYC</text>
+  <text x="416" y="356" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$3.8M</text>
+  <rect x="492" y="346" width="68" height="16" rx="8" fill="rgba(6,182,212,0.2)"/>
+  <text x="526" y="358" font-family="system-ui,sans-serif" font-size="9" fill="#06b6d4" text-anchor="middle">Showing Set</text>
+
+  <line x1="188" y1="368" x2="604" y2="368" stroke="#334155" stroke-width="1"/>
+  <text x="206" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#e2e8f0">Fatima Al-Zaabi</text>
+  <text x="296" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">2BR Villa, Abu Dhabi</text>
+  <text x="416" y="384" font-family="system-ui,sans-serif" font-size="10" fill="#22c55e">$620K</text>
+  <rect x="492" y="374" width="68" height="16" rx="8" fill="rgba(34,197,94,0.2)"/>
+  <text x="526" y="386" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="middle">Qualified</text>
+
+  <text x="206" y="450" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">+68 more inquiries this week · 42% qualification rate · $2.4M active pipeline</text>
+
+  <!-- Lead pipeline + stats -->
+  <rect x="616" y="172" width="244" height="148" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="634" y="196" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">Lead Pipeline</text>
+
+  <text x="634" y="220" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">New inquiries</text>
+  <rect x="634" y="226" width="194" height="7" rx="3" fill="#0f172a"/>
+  <rect x="634" y="226" width="194" height="7" rx="3" fill="url(#gC)"/>
+  <text x="840" y="234" font-family="system-ui,sans-serif" font-size="9" fill="#06b6d4" text-anchor="end">74</text>
+
+  <text x="634" y="252" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Qualified leads</text>
+  <rect x="634" y="258" width="194" height="7" rx="3" fill="#0f172a"/>
+  <rect x="634" y="258" width="82" height="7" rx="3" fill="url(#gP)"/>
+  <text x="840" y="266" font-family="system-ui,sans-serif" font-size="9" fill="#a78bfa" text-anchor="end">31</text>
+
+  <text x="634" y="284" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Showings booked</text>
+  <rect x="634" y="290" width="194" height="7" rx="3" fill="#0f172a"/>
+  <rect x="634" y="290" width="47" height="7" rx="3" fill="#22c55e"/>
+  <text x="840" y="298" font-family="system-ui,sans-serif" font-size="9" fill="#22c55e" text-anchor="end">18</text>
+
+  <text x="634" y="316" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Deals in progress</text>
+  <rect x="634" y="322" width="194" height="7" rx="3" fill="#0f172a"/>
+  <rect x="634" y="322" width="21" height="7" rx="3" fill="#f59e0b"/>
+  <text x="840" y="330" font-family="system-ui,sans-serif" font-size="9" fill="#f59e0b" text-anchor="end">8</text>
+
+  <rect x="616" y="332" width="244" height="138" rx="9" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="634" y="356" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">AI Performance</text>
+
+  <text x="634" y="380" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Inquiries answered</text>
+  <text x="848" y="380" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="end">74</text>
+  <text x="634" y="402" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Showings auto-scheduled</text>
+  <text x="848" y="402" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#06b6d4" text-anchor="end">18</text>
+  <text x="634" y="424" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Missed inquiries</text>
+  <text x="848" y="424" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#22c55e" text-anchor="end">0</text>
+  <text x="634" y="446" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">Agent hours saved</text>
+  <text x="848" y="446" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#a78bfa" text-anchor="end">6.8 hrs</text>
+
+  <rect x="188" y="484" width="672" height="20" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="206" cy="494" r="4" fill="#22c55e"/>
+  <text x="218" y="498" font-family="system-ui,sans-serif" font-size="9" fill="#94a3b8">AI Agent Online · 74 inquiries handled · 18 showings booked · Powered by Wordflow AI</text>
+</svg>

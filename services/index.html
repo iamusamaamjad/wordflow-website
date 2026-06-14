@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Agent Services for Every Business | Wordflow AI</title>
+  <meta name="description" content="Wordflow AI builds custom AI agents for hotels, clinics, restaurants, e-commerce, real estate and more. Phone calls, WhatsApp, email automation — all handled 24/7." />
+  <link rel="canonical" href="https://www.wordflow.site/services/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.wordflow.site/services/" />
+  <meta property="og:title" content="AI Agent Services for Every Business | Wordflow AI" />
+  <meta property="og:description" content="Custom AI agents for hotels, clinics, restaurants, e-commerce & more. 24/7 phone, WhatsApp, email automation." />
+  <meta property="og:image" content="https://www.wordflow.site/og-image.svg" />
+  <meta property="og:site_name" content="Wordflow AI" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" /></noscript>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css?v=7" />
+  <style>
+    /* Page hero */
+    .page-hero{padding:130px 0 72px;text-align:center;position:relative;overflow:hidden}
+    .page-hero-bg{position:absolute;inset:0;pointer-events:none}
+    .page-hero .orb{opacity:.07}
+    .page-hero .container{position:relative;z-index:1}
+    .page-hero h1{font-size:clamp(32px,5vw,58px);font-weight:900;line-height:1.1;letter-spacing:-1.5px;margin-bottom:18px}
+    .page-hero p{font-size:clamp(15px,2vw,18px);color:var(--text-muted);max-width:580px;margin:0 auto 36px;line-height:1.7}
+    .page-hero p strong{color:var(--text)}
+    .breadcrumb{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--text-muted);margin-bottom:24px;flex-wrap:wrap}
+    .breadcrumb a{color:var(--amber);text-decoration:none}
+    .breadcrumb span{color:var(--border-2)}
+
+    /* Feature cards (What you get) */
+    .services-features{padding:80px 0;background:var(--bg-2)}
+    .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .feat-card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:32px 28px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+    .feat-card:hover{border-color:rgba(245,158,11,.4);transform:translateY(-5px);box-shadow:0 12px 40px rgba(245,158,11,.1)}
+    .feat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--amber),var(--red));transform:scaleX(0);transition:transform .3s;transform-origin:left}
+    .feat-card:hover::before{transform:scaleX(1)}
+    .feat-num{position:absolute;top:16px;right:16px;font-size:42px;font-weight:900;color:rgba(245,158,11,.07);line-height:1}
+    .feat-icon{font-size:40px;margin-bottom:16px}
+    .feat-card h3{font-size:17px;font-weight:700;margin-bottom:10px}
+    .feat-card p{font-size:14px;color:var(--text-muted);line-height:1.65}
+
+    /* Industries */
+    .industries{padding:80px 0}
+    .industry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .industry-card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s,box-shadow .3s;position:relative;overflow:hidden}
+    .industry-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(245,158,11,.06),transparent);opacity:0;transition:opacity .3s;pointer-events:none}
+    .industry-card:hover{border-color:rgba(245,158,11,.4);transform:translateY(-5px);box-shadow:0 12px 40px rgba(245,158,11,.1)}
+    .industry-card:hover::after{opacity:1}
+    .industry-icon{font-size:44px;margin-bottom:16px}
+    .industry-card h3{font-size:18px;font-weight:700;margin-bottom:12px}
+    .industry-card p{font-size:14px;color:var(--text-muted);line-height:1.65;flex:1;margin-bottom:20px}
+    .industry-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+    .itag{font-size:11px;font-weight:600;padding:4px 12px;border-radius:100px;background:rgba(245,158,11,.08);color:var(--amber);border:1px solid rgba(245,158,11,.2)}
+    .industry-link{color:var(--green);text-decoration:none;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px;transition:color .2s,gap .2s}
+    .industry-link:hover{color:var(--amber-l);gap:10px}
+    .industry-card.special{background:linear-gradient(135deg,rgba(245,158,11,.08),var(--bg-card));border-color:rgba(245,158,11,.2)}
+
+    /* How it works */
+    .hiw{padding:80px 0;background:var(--bg-2)}
+    .hiw-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;margin-bottom:40px}
+    .hiw-steps::before{content:'';position:absolute;top:60px;left:16.67%;right:16.67%;height:2px;background:linear-gradient(90deg,var(--amber),var(--red));opacity:.25}
+    .hiw-step{text-align:center;padding:0 20px;position:relative}
+    .hiw-step-num{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--red));display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#fff;margin:0 auto 20px;position:relative;z-index:1;box-shadow:0 0 30px rgba(245,158,11,.3)}
+    .hiw-step-icon{font-size:32px;margin-bottom:14px}
+    .hiw-step h3{font-size:17px;font-weight:700;margin-bottom:10px}
+    .hiw-step p{font-size:14px;color:var(--text-muted);line-height:1.65;max-width:240px;margin:0 auto}
+
+    /* Channel list */
+    .channels{padding:80px 0}
+    .channels-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:900px;margin:0 auto}
+    .channel-card{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:24px 28px;display:flex;align-items:flex-start;gap:18px;transition:transform .3s,border-color .3s}
+    .channel-card:hover{border-color:rgba(245,158,11,.35);transform:translateY(-3px)}
+    .ch-icon{font-size:32px;flex-shrink:0;width:48px;height:48px;border-radius:12px;background:rgba(245,158,11,.08);display:flex;align-items:center;justify-content:center}
+    .ch-body h3{font-size:16px;font-weight:700;margin-bottom:6px}
+    .ch-body p{font-size:14px;color:var(--text-muted);line-height:1.6}
+
+    /* CTA bar */
+    .services-cta-bar{padding:80px 0;background:var(--bg)}
+    .cta-box{background:linear-gradient(135deg,rgba(245,158,11,.1),rgba(239,68,68,.06));border:1px solid rgba(245,158,11,.25);border-radius:24px;padding:60px 48px;text-align:center;position:relative;overflow:hidden}
+    .cta-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(245,158,11,.07),transparent);pointer-events:none}
+    .cta-box h2{font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.15;margin-bottom:16px}
+    .cta-box p{font-size:17px;color:var(--text-muted);max-width:520px;margin:0 auto 36px;line-height:1.7}
+    .cta-box p strong{color:var(--text)}
+    .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+    /* WhatsApp API section */
+    .wa-api-section{padding:80px 0;background:var(--bg)}
+    .wa-api-banner{background:linear-gradient(135deg,rgba(37,211,102,.07),rgba(245,158,11,.06));border:1px solid rgba(37,211,102,.25);border-radius:24px;padding:56px 48px;position:relative;overflow:hidden}
+    .wa-api-banner::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 80% 50%,rgba(37,211,102,.06),transparent);pointer-events:none}
+    .wa-api-inner{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+    .wa-api-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);border-radius:100px;padding:6px 16px;font-size:12px;font-weight:700;color:#25d366;letter-spacing:.5px;text-transform:uppercase;margin-bottom:20px}
+    .wa-api-badge::before{content:'';width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 8px #25d366;flex-shrink:0}
+    .wa-api-left h2{font-size:clamp(24px,3.5vw,38px);font-weight:800;line-height:1.2;margin-bottom:16px}
+    .wa-api-left p{font-size:16px;color:var(--text-muted);line-height:1.7;margin-bottom:28px}
+    .wa-api-btns{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-wa-api{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;padding:14px 28px;border-radius:100px;font-size:15px;font-weight:700;text-decoration:none;transition:transform .25s,box-shadow .25s;box-shadow:0 4px 20px rgba(37,211,102,.25)}
+    .btn-wa-api:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(37,211,102,.35)}
+    .wa-api-features{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .wa-feat{background:rgba(255,255,255,.03);border:1px solid rgba(37,211,102,.12);border-radius:14px;padding:20px 18px}
+    .wa-feat-icon{font-size:28px;margin-bottom:10px}
+    .wa-feat h4{font-size:14px;font-weight:700;margin-bottom:6px;color:var(--text)}
+    .wa-feat p{font-size:13px;color:var(--text-muted);line-height:1.55}
+
+    /* Blog preview section */
+    .blog-preview{padding:80px 0;background:var(--bg-2)}
+    .blog-cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .blog-prev-card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s;text-decoration:none;display:block}
+    .blog-prev-card:hover{border-color:rgba(245,158,11,.4);transform:translateY(-5px);box-shadow:0 12px 40px rgba(245,158,11,.1)}
+    .blog-prev-body{padding:24px}
+    .blog-prev-cat{display:inline-block;background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.2);border-radius:100px;padding:3px 12px;font-size:11px;font-weight:700;color:var(--amber);letter-spacing:.4px;text-transform:uppercase;margin-bottom:12px}
+    .blog-prev-title{font-size:16px;font-weight:800;color:var(--text);line-height:1.3;margin-bottom:10px}
+    .blog-prev-excerpt{font-size:13px;color:var(--text-muted);line-height:1.6;margin-bottom:16px}
+    .blog-prev-readmore{font-size:13px;font-weight:600;color:var(--amber);display:inline-flex;align-items:center;gap:5px}
+    .blog-view-all{text-align:center;margin-top:40px}
+
+    /* Mobile */
+    @media(max-width:900px){
+      .feat-grid{grid-template-columns:1fr 1fr}
+      .industry-grid{grid-template-columns:1fr 1fr}
+      .hiw-steps{grid-template-columns:1fr}
+      .hiw-steps::before{display:none}
+      .channels-grid{grid-template-columns:1fr}
+      .cta-box{padding:40px 24px}
+      .wa-api-inner{grid-template-columns:1fr}
+      .blog-cards-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:640px){
+      .page-hero{padding:110px 0 56px}
+      .feat-grid{grid-template-columns:1fr}
+      .industry-grid{grid-template-columns:1fr}
+      .channels-grid{grid-template-columns:1fr}
+      .cta-btns{flex-direction:column;align-items:stretch}
+      .cta-btns .btn{width:100%;justify-content:center}
+      .wa-api-banner{padding:36px 24px}
+      .wa-api-features{grid-template-columns:1fr}
+      .wa-api-btns{flex-direction:column}
+      .wa-api-btns .btn-wa-api,.wa-api-btns .btn{width:100%;justify-content:center}
+      .blog-cards-grid{grid-template-columns:1fr}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Wordflow AI Services",
+    "url": "https://www.wordflow.site/services/",
+    "description": "AI agent services for hotels, clinics, restaurants, e-commerce, real estate, and any business. Custom-built, live in 24 hours.",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"item":{"@type":"Service","name":"Hotel AI Agent","url":"https://www.wordflow.site/hotel-ai-agent/","description":"24/7 AI front desk for hotels — room reservations, guest FAQs, check-in/out, and booking management.","provider":{"@type":"Organization","name":"Wordflow AI"}}},
+      {"@type":"ListItem","position":2,"item":{"@type":"Service","name":"Clinic AI Agent","url":"https://www.wordflow.site/clinic-ai-agent/","description":"AI receptionist for clinics — appointment booking, doctor availability, patient FAQs, reminders.","provider":{"@type":"Organization","name":"Wordflow AI"}}},
+      {"@type":"ListItem","position":3,"item":{"@type":"Service","name":"Restaurant AI Agent","url":"https://www.wordflow.site/restaurant-ai-agent/","description":"AI agent for restaurants — order taking, menu queries, delivery management, reservations.","provider":{"@type":"Organization","name":"Wordflow AI"}}},
+      {"@type":"ListItem","position":4,"item":{"@type":"Service","name":"E-commerce AI Agent","url":"https://www.wordflow.site/ecommerce-ai-agent/","description":"24/7 AI agent for online stores — product queries, order placement, delivery tracking, upselling.","provider":{"@type":"Organization","name":"Wordflow AI"}}},
+      {"@type":"ListItem","position":5,"item":{"@type":"Service","name":"Real Estate AI Agent","url":"https://www.wordflow.site/real-estate-ai-agent/","description":"AI agent for real estate — property queries, site visit scheduling, buyer follow-ups.","provider":{"@type":"Organization","name":"Wordflow AI"}}},
+      {"@type":"ListItem","position":6,"item":{"@type":"Service","name":"WhatsApp Business API Setup","url":"https://www.wordflow.site/whatsapp-api/","description":"Complete WhatsApp Business API setup — bulk messaging, chatbot, order alerts, verified business profile.","provider":{"@type":"Organization","name":"Wordflow AI"}}}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Wordflow AI",
+    "url": "https://www.wordflow.site",
+    "logo": "https://www.wordflow.site/favicon.svg",
+    "description": "Wordflow AI builds custom AI agents for businesses — hotels, clinics, restaurants, e-commerce, real estate. 24/7 automation, live in 24 hours.",
+    "email": "contact@wordflow.site",
+    "address": {"@type":"PostalAddress","addressCountry":"PK","addressLocality":"Lahore"},
+    "contactPoint": {"@type":"ContactPoint","contactType":"Customer Support","url":"https://wa.me/923208142980","availableLanguage":["English","Arabic","Urdu"]}
+  }
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="36" height="30" viewBox="0 0 38 32" fill="none">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="38" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#EF4444"/>
+              </linearGradient>
+              <filter id="glow"><feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+              <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <rect x="1"  y="13" width="3.5" height="6"  rx="1.75" fill="url(#logoGrad)" opacity="0.6" filter="url(#glow)"/>
+            <rect x="7"  y="8"  width="3.5" height="16" rx="1.75" fill="url(#logoGrad)" opacity="0.8" filter="url(#glow)"/>
+            <rect x="13" y="2"  width="3.5" height="28" rx="1.75" fill="url(#logoGrad)" filter="url(#glow)"/>
+            <rect x="19" y="6"  width="3.5" height="20" rx="1.75" fill="url(#logoGrad)" opacity="0.9" filter="url(#glow)"/>
+            <rect x="25" y="10" width="3.5" height="12" rx="1.75" fill="url(#logoGrad)" opacity="0.75" filter="url(#glow)"/>
+            <rect x="31" y="14" width="3.5" height="5"  rx="1.75" fill="url(#logoGrad)" opacity="0.5" filter="url(#glow)"/>
+          </svg>
+        </div>
+        <span>Wordflow <span class="logo-ai">AI</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services/" style="color:var(--amber-l);">Services</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/923208142980" class="btn btn-whatsapp nav-cta" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 22 22" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11 1C5.477 1 1 5.477 1 11c0 1.89.523 3.66 1.435 5.17L1 21l4.98-1.405A9.96 9.96 0 0011 21c5.523 0 10-4.477 10-10S16.523 1 11 1zm-1.2 14.3c-2.8-1.4-4.6-4.2-4.7-4.4-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.6l.9 2.3c.1.2.1.4 0 .6l-.5.6-.4.5c.1.2 1.2 2 2.9 2.7l.5-.6c.2-.2.4-.3.7-.2l2.2.9c.3.1.5.2.5.4.1.3.1 1-.6 1.7-.6.6-1.2.7-1.6.8-.4.1-.7-.1-1.5-.5z" fill="currentColor"/></svg>
+        WhatsApp Us
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/">Home</a>
+      <a href="/services/" style="color:var(--amber-l);font-weight:700;">Services</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="/contact/">Contact</a>
+      <a href="https://wa.me/923208142980" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us Worldwide</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="container">
+      <div class="breadcrumb animate-fade-up">
+        <a href="/">Home</a>
+        <span>›</span>
+        <span>Services</span>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+        <div class="section-badge animate-fade-up delay-1" style="margin:0;">AI Agent Services</div>
+        <div class="animate-fade-up delay-1" style="display:inline-flex;align-items:center;gap:6px;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);border-radius:100px;padding:5px 16px;font-size:12px;font-weight:700;color:#25d366;letter-spacing:.5px;text-transform:uppercase;"><span style="width:7px;height:7px;border-radius:50%;background:#25d366;box-shadow:0 0 6px #25d366;display:inline-block;"></span>WhatsApp API Now Available</div>
+      </div>
+      <h1 class="animate-fade-up delay-2">
+        Custom AI Agents —<br />
+        <span class="gradient-text">Built for Your Business.</span>
+      </h1>
+      <p class="animate-fade-up delay-3">
+        We don't sell generic software. We <strong>build, train, and deploy</strong> a fully custom AI agent that knows your business inside out — and handles your customers 24/7. Now also offering <strong>WhatsApp API</strong> setup & automation.
+      </p>
+      <div class="animate-fade-up delay-4" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="https://wa.me/923208142980?text=Hi%2C%20I%20want%20to%20get%20WhatsApp%20API%20for%20my%20business" class="btn btn-lg" style="background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:100px;font-weight:700;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.3);" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 22 22" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11 1C5.477 1 1 5.477 1 11c0 1.89.523 3.66 1.435 5.17L1 21l4.98-1.405A9.96 9.96 0 0011 21c5.523 0 10-4.477 10-10S16.523 1 11 1zm-1.2 14.3c-2.8-1.4-4.6-4.2-4.7-4.4-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.6l.9 2.3c.1.2.1.4 0 .6l-.5.6-.4.5c.1.2 1.2 2 2.9 2.7l.5-.6c.2-.2.4-.3.7-.2l2.2.9c.3.1.5.2.5.4.1.3.1 1-.6 1.7-.6.6-1.2.7-1.6.8-.4.1-.7-.1-1.5-.5z" fill="currentColor"/></svg>
+          Get WhatsApp API
+        </a>
+        <a href="/pricing/" class="btn btn-ghost btn-lg">View Pricing →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section class="services-features">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">Everything Included</div>
+        <h2 class="section-title">What You Get —<br /><span class="gradient-text">Nothing Extra to Buy.</span></h2>
+        <p class="section-subtitle">Every plan includes these features. Built specifically for your business. Live in 24 hours.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-card animate-on-scroll">
+          <div class="feat-num">01</div>
+          <div class="feat-icon">🤖</div>
+          <h3>Custom AI Agent — Built for You</h3>
+          <p>Not a template. We study your business: your products, pricing, FAQs, tone of voice — then build an AI that represents you perfectly.</p>
+        </div>
+        <div class="feat-card animate-on-scroll delay-1">
+          <div class="feat-num">02</div>
+          <div class="feat-icon">⚡</div>
+          <h3>Live on Your Website in 24 Hours</h3>
+          <p>Order today, AI goes live tomorrow. We handle building, testing, and installing everything. Zero effort from your side.</p>
+        </div>
+        <div class="feat-card animate-on-scroll delay-2">
+          <div class="feat-num">03</div>
+          <div class="feat-icon">📞</div>
+          <h3>Phone Calls Handled 24/7</h3>
+          <p>Ultra-realistic AI voice handles every inbound call. Books appointments, answers queries, takes orders — with 0.8s response time.</p>
+        </div>
+        <div class="feat-card animate-on-scroll">
+          <div class="feat-num">04</div>
+          <div class="feat-icon">💬</div>
+          <h3>WhatsApp & Chat Automation</h3>
+          <p>Instant replies on WhatsApp, website chat, and more. Your customers never wait for a response again — even at 3am.</p>
+        </div>
+        <div class="feat-card animate-on-scroll delay-1">
+          <div class="feat-num">05</div>
+          <div class="feat-icon">📊</div>
+          <h3>Real-Time Dashboard</h3>
+          <p>Log in anytime to see every call, booking, lead, and conversation. Full visibility into what your AI is doing — always.</p>
+        </div>
+        <div class="feat-card animate-on-scroll delay-2">
+          <div class="feat-num">06</div>
+          <div class="feat-icon">🛠️</div>
+          <h3>Weekly Support & Updates</h3>
+          <p>Our team monitors your AI agent every week. Updates, improvements, fine-tuning — all included in your plan. No extra charges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNICATION CHANNELS -->
+  <section class="channels">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">All Channels Covered</div>
+        <h2 class="section-title">One AI Agent.<br /><span class="gradient-text">Every Channel Your Customers Use.</span></h2>
+        <p class="section-subtitle">Your customers reach you in many ways. Your AI handles them all — simultaneously, 24/7.</p>
+      </div>
+      <div class="channels-grid">
+        <div class="channel-card animate-on-scroll">
+          <div class="ch-icon">📞</div>
+          <div class="ch-body">
+            <h3>Phone Call Agent</h3>
+            <p>Ultra-realistic AI voice answers every call instantly. Books appointments, handles FAQs, takes orders. Never busy, never misses a call.</p>
+          </div>
+        </div>
+        <div class="channel-card animate-on-scroll delay-1">
+          <div class="ch-icon">💬</div>
+          <div class="ch-body">
+            <h3>WhatsApp Automation</h3>
+            <p>Instant, intelligent replies on WhatsApp. Sends quotes, confirms bookings, follows up with leads — fully automated.</p>
+          </div>
+        </div>
+        <div class="channel-card animate-on-scroll">
+          <div class="ch-icon">📧</div>
+          <div class="ch-body">
+            <h3>Email Follow-up Bot</h3>
+            <p>Automatically follows up with leads over email. Sends reminders, booking confirmations, and re-engages cold leads.</p>
+          </div>
+        </div>
+        <div class="channel-card animate-on-scroll delay-1">
+          <div class="ch-icon">🌐</div>
+          <div class="ch-body">
+            <h3>Website Chat Widget</h3>
+            <p>A live AI chat widget on your website. Engages every visitor, answers questions, and converts them into paying customers.</p>
+          </div>
+        </div>
+        <div class="channel-card animate-on-scroll">
+          <div class="ch-icon">📅</div>
+          <div class="ch-body">
+            <h3>Appointment Booking</h3>
+            <p>Customers book directly through the AI — no back-and-forth needed. Integrated with your calendar and sends confirmations automatically.</p>
+          </div>
+        </div>
+        <div class="channel-card animate-on-scroll delay-1">
+          <div class="ch-icon">🔗</div>
+          <div class="ch-body">
+            <h3>CRM & Webhook Integration</h3>
+            <p>Connects to your existing tools — N8N, Zapier, HubSpot, and more. Every lead, call, and booking synced automatically.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP API SECTION -->
+  <section class="wa-api-section">
+    <div class="container">
+      <div class="wa-api-banner animate-on-scroll">
+        <div class="wa-api-inner">
+          <div class="wa-api-left">
+            <div class="wa-api-badge">New Service — WhatsApp API</div>
+            <h2>Get <span class="gradient-text" style="background:linear-gradient(135deg,#25d366,#128c7e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">WhatsApp API</span> for Your Business</h2>
+            <p>We now set up the official <strong>Meta WhatsApp Business API</strong> for your business — giving you the power to send bulk messages, automate customer replies, send order updates, run chatbots, and recover abandoned carts — all from WhatsApp.</p>
+            <div class="wa-api-btns">
+              <a href="https://wa.me/923208142980?text=Hi%2C%20I%20want%20to%20get%20WhatsApp%20API%20for%20my%20business" class="btn-wa-api" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 22 22" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11 1C5.477 1 1 5.477 1 11c0 1.89.523 3.66 1.435 5.17L1 21l4.98-1.405A9.96 9.96 0 0011 21c5.523 0 10-4.477 10-10S16.523 1 11 1zm-1.2 14.3c-2.8-1.4-4.6-4.2-4.7-4.4-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.6l.9 2.3c.1.2.1.4 0 .6l-.5.6-.4.5c.1.2 1.2 2 2.9 2.7l.5-.6c.2-.2.4-.3.7-.2l2.2.9c.3.1.5.2.5.4.1.3.1 1-.6 1.7-.6.6-1.2.7-1.6.8-.4.1-.7-.1-1.5-.5z" fill="currentColor"/></svg>
+                Get WhatsApp API Now
+              </a>
+              <a href="/pricing/" class="btn btn-ghost">See Pricing →</a>
+            </div>
+            <p style="font-size:13px;color:var(--text-muted);margin-top:16px;">✅ 100% Meta Approved &nbsp;·&nbsp; ✅ Setup in 48 Hours &nbsp;·&nbsp; ✅ Full Support Included</p>
+          </div>
+          <div class="wa-api-features">
+            <div class="wa-feat">
+              <div class="wa-feat-icon">📢</div>
+              <h4>Bulk Messaging</h4>
+              <p>Send promotional messages to thousands of customers at once. Promotions, offers, announcements — all automated.</p>
+            </div>
+            <div class="wa-feat">
+              <div class="wa-feat-icon">🤖</div>
+              <h4>AI Chatbot</h4>
+              <p>Smart auto-replies 24/7. Your customers get instant answers on WhatsApp without any human involvement.</p>
+            </div>
+            <div class="wa-feat">
+              <div class="wa-feat-icon">🔔</div>
+              <h4>Order Notifications</h4>
+              <p>Automatic order confirmations, shipping updates, and delivery alerts sent straight to customer WhatsApp.</p>
+            </div>
+            <div class="wa-feat">
+              <div class="wa-feat-icon">🛒</div>
+              <h4>Cart Recovery</h4>
+              <p>Recover lost sales with automated WhatsApp reminders to customers who left without buying.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="industries" style="background:var(--bg-2);">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">Industries We Serve</div>
+        <h2 class="section-title">Whatever Your Business —<br /><span class="gradient-text">We Have Your AI.</span></h2>
+        <p class="section-subtitle">We've built AI agents for every business type. Your industry is covered.</p>
+      </div>
+      <div class="industry-grid">
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon">🏨</div>
+          <h3>Hotel & Hospitality</h3>
+          <p>AI front desk that never sleeps. Handles room availability, instant reservations, check-in/out queries, guest FAQs, and upsells — all automatically.</p>
+          <div class="industry-tags">
+            <span class="itag">Reservations</span>
+            <span class="itag">Guest FAQs</span>
+            <span class="itag">Upselling</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20hotel" class="industry-link" target="_blank" rel="noopener">Get Hotel AI Agent →</a>
+        </div>
+
+        <div class="industry-card animate-on-scroll delay-1">
+          <div class="industry-icon">🏥</div>
+          <h3>Clinic & Hospital</h3>
+          <p>Your receptionist never needs a break. Appointment booking, doctor availability, patient FAQs, reminders, cancellations — zero missed calls.</p>
+          <div class="industry-tags">
+            <span class="itag">Appointments</span>
+            <span class="itag">Reminders</span>
+            <span class="itag">Patient FAQs</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20clinic" class="industry-link" target="_blank" rel="noopener">Get Clinic AI Agent →</a>
+        </div>
+
+        <div class="industry-card animate-on-scroll delay-2">
+          <div class="industry-icon">🛍️</div>
+          <h3>E-commerce & Retail</h3>
+          <p>AI that sells 24/7. Product details, pricing, stock status, order placement, delivery tracking — every customer served instantly, even at 3am.</p>
+          <div class="industry-tags">
+            <span class="itag">Order Tracking</span>
+            <span class="itag">Product Queries</span>
+            <span class="itag">24/7 Sales</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20store" class="industry-link" target="_blank" rel="noopener">Get E-commerce AI Agent →</a>
+        </div>
+
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon">🎓</div>
+          <h3>Education & Coaching</h3>
+          <p>Course details, fee structures, enrollment, admission deadlines, class schedules — students get instant answers and enroll faster.</p>
+          <div class="industry-tags">
+            <span class="itag">Enrollment</span>
+            <span class="itag">Course Info</span>
+            <span class="itag">Deadlines</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20school" class="industry-link" target="_blank" rel="noopener">Get Education AI Agent →</a>
+        </div>
+
+        <div class="industry-card animate-on-scroll delay-1">
+          <div class="industry-icon">🏠</div>
+          <h3>Real Estate</h3>
+          <p>Property queries, pricing, virtual tour scheduling, buyer follow-ups — AI converts every inquiry into a site visit automatically.</p>
+          <div class="industry-tags">
+            <span class="itag">Site Visits</span>
+            <span class="itag">Property Queries</span>
+            <span class="itag">Follow-ups</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20real%20estate" class="industry-link" target="_blank" rel="noopener">Get Real Estate AI Agent →</a>
+        </div>
+
+        <div class="industry-card animate-on-scroll delay-2">
+          <div class="industry-icon">🍽️</div>
+          <h3>Restaurant & Food</h3>
+          <p>Take orders, read the full menu, handle delivery, manage table reservations — AI staff that never makes mistakes and works every shift.</p>
+          <div class="industry-tags">
+            <span class="itag">Orders</span>
+            <span class="itag">Reservations</span>
+            <span class="itag">Delivery</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20need%20AI%20for%20my%20restaurant" class="industry-link" target="_blank" rel="noopener">Get Restaurant AI Agent →</a>
+        </div>
+
+        <div class="industry-card special animate-on-scroll" style="border-color:rgba(37,211,102,.25);background:linear-gradient(135deg,rgba(37,211,102,.06),var(--bg-card));">
+          <div class="industry-icon">💚</div>
+          <h3>WhatsApp API Setup & Automation</h3>
+          <p>Get the official WhatsApp Business API for your business — bulk messaging, automated replies, order notifications, abandoned cart recovery, and full chatbot integration. 100% Meta-approved.</p>
+          <div class="industry-tags">
+            <span class="itag" style="background:rgba(37,211,102,.08);color:#25d366;border-color:rgba(37,211,102,.2);">Bulk Messaging</span>
+            <span class="itag" style="background:rgba(37,211,102,.08);color:#25d366;border-color:rgba(37,211,102,.2);">Chatbot</span>
+            <span class="itag" style="background:rgba(37,211,102,.08);color:#25d366;border-color:rgba(37,211,102,.2);">Notifications</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=Hi%2C%20I%20want%20to%20get%20WhatsApp%20API%20for%20my%20business" class="industry-link" target="_blank" rel="noopener" style="color:#25d366;">Get WhatsApp API →</a>
+        </div>
+
+        <div class="industry-card special animate-on-scroll">
+          <div class="industry-icon">💼</div>
+          <h3>Any Other Business</h3>
+          <p>Insurance, travel, logistics, law firm, beauty salon, car rental — we build custom AI for any business type, any workflow, any scale.</p>
+          <div class="industry-tags">
+            <span class="itag">Insurance</span>
+            <span class="itag">Travel</span>
+            <span class="itag">Logistics</span>
+            <span class="itag">Legal</span>
+          </div>
+          <a href="https://wa.me/923208142980?text=I%20have%20a%20different%20business%20and%20need%20AI" class="industry-link" target="_blank" rel="noopener">Tell Us Your Business →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="hiw">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">How It Works</div>
+        <h2 class="section-title">3 Simple Steps.<br /><span class="gradient-text">Your AI Is Running Tomorrow.</span></h2>
+        <p class="section-subtitle">We do everything. You just tell us about your business — we take it from there.</p>
+      </div>
+      <div class="hiw-steps">
+        <div class="hiw-step animate-on-scroll">
+          <div class="hiw-step-num">01</div>
+          <div class="hiw-step-icon">💬</div>
+          <h3>Tell Us About Your Business</h3>
+          <p>WhatsApp us or fill the form. Tell us your business type and what you want automated. Takes 5 minutes.</p>
+        </div>
+        <div class="hiw-step animate-on-scroll delay-1">
+          <div class="hiw-step-num">02</div>
+          <div class="hiw-step-icon">⚙️</div>
+          <h3>We Build Your Custom AI Agent</h3>
+          <p>Our team builds, trains and tests your AI agent specifically for your business. Done within 24 hours.</p>
+        </div>
+        <div class="hiw-step animate-on-scroll delay-2">
+          <div class="hiw-step-num">03</div>
+          <div class="hiw-step-icon">🚀</div>
+          <h3>AI Goes Live — You Sit Back</h3>
+          <p>We deploy it on your website. AI starts handling calls, messages and bookings. Watch your revenue grow.</p>
+        </div>
+      </div>
+      <div class="hiw-cta animate-on-scroll" style="text-align:center;">
+        <a href="https://wa.me/923208142980?text=Hi%2C%20I%20want%20to%20start%20my%20AI%20agent" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Start My AI Agent Today →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG PREVIEW -->
+  <section class="blog-preview">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <div class="section-badge">From Our Blog</div>
+        <h2 class="section-title">Learn How AI Agents<br /><span class="gradient-text">Help Real Businesses Grow.</span></h2>
+        <p class="section-subtitle">Practical guides and case studies on AI automation for hotels, clinics, restaurants, and more.</p>
+      </div>
+      <div class="blog-cards-grid">
+        <a class="blog-prev-card animate-on-scroll" href="/blog/how-ai-agents-help-hotels-increase-bookings/">
+          <div class="blog-prev-body">
+            <div class="blog-prev-cat">Hotel AI Agent</div>
+            <div class="blog-prev-title">How AI Agents Help Hotels Increase Bookings by 40%</div>
+            <p class="blog-prev-excerpt">Hotels lose thousands monthly from missed calls. Discover how AI eliminates missed bookings and delivers measurable revenue results.</p>
+            <span class="blog-prev-readmore">Read Article →</span>
+          </div>
+        </a>
+        <a class="blog-prev-card animate-on-scroll delay-1" href="/blog/how-ai-agents-help-clinics-reduce-staff-load/">
+          <div class="blog-prev-body">
+            <div class="blog-prev-cat">Clinic AI Agent</div>
+            <div class="blog-prev-title">How AI Agents Help Clinics Reduce Staff Load by 90%</div>
+            <p class="blog-prev-excerpt">Clinic receptionists spend 3+ hours daily on repetitive booking calls. See how AI eliminates this bottleneck automatically.</p>
+            <span class="blog-prev-readmore">Read Article →</span>
+          </div>
+        </a>
+        <a class="blog-prev-card animate-on-scroll delay-2" href="/blog/how-ai-agents-help-restaurants-increase-orders/">
+          <div class="blog-prev-body">
+            <div class="blog-prev-cat">Restaurant AI Agent</div>
+            <div class="blog-prev-title">How AI Agents Help Restaurants Increase Orders by 35%</div>
+            <p class="blog-prev-excerpt">Every missed call during dinner rush is a lost order. See how AI agents answer every call and increase revenue from month one.</p>
+            <span class="blog-prev-readmore">Read Article →</span>
+          </div>
+        </a>
+      </div>
+      <div class="blog-view-all animate-on-scroll">
+        <a href="/blog/" class="btn btn-ghost btn-lg">View All Articles →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAR -->
+  <section class="services-cta-bar">
+    <div class="container">
+      <div class="cta-box animate-on-scroll">
+        <div class="section-badge" style="margin-bottom:20px;">Ready to Start?</div>
+        <h2>Get Your Custom AI Agent —<br /><span class="gradient-text">Free for 7 Days.</span></h2>
+        <p>No credit card. No contracts. We build it, install it, and run it. <strong>Most clients are live within 24 hours.</strong></p>
+        <div class="cta-btns">
+          <a href="https://wa.me/923208142980?text=Hi%2C%20I%20want%20to%20get%20an%20AI%20agent%20for%20my%20business" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 22 22" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11 1C5.477 1 1 5.477 1 11c0 1.89.523 3.66 1.435 5.17L1 21l4.98-1.405A9.96 9.96 0 0011 21c5.523 0 10-4.477 10-10S16.523 1 11 1zm-1.2 14.3c-2.8-1.4-4.6-4.2-4.7-4.4-.1-.2-1-1.4-1-2.7 0-1.3.7-1.9 1-2.2.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.6l.9 2.3c.1.2.1.4 0 .6l-.5.6-.4.5c.1.2 1.2 2 2.9 2.7l.5-.6c.2-.2.4-.3.7-.2l2.2.9c.3.1.5.2.5.4.1.3.1 1-.6 1.7-.6.6-1.2.7-1.6.8-.4.1-.7-.1-1.5-.5z" fill="currentColor"/></svg>
+            Start Free Trial on WhatsApp
+          </a>
+          <a href="/pricing/" class="btn btn-ghost btn-lg">See All Plans →</a>
+          <a href="/contact/" class="btn btn-ghost btn-lg">Fill Order Form →</a>
+        </div>
+        <p style="font-size:13px;color:var(--text-muted);margin-top:16px;">✓ 7-day free trial &nbsp;·&nbsp; ✓ 100% money-back guarantee &nbsp;·&nbsp; ✓ No credit card</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo">
+            <div class="logo-icon">
+              <svg width="32" height="27" viewBox="0 0 38 32" fill="none">
+                <defs><linearGradient id="logoGrad2" x1="0" y1="0" x2="38" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#EF4444"/></linearGradient></defs>
+                <rect x="1" y="13" width="3.5" height="6" rx="1.75" fill="url(#logoGrad2)" opacity="0.6"/>
+                <rect x="7" y="8" width="3.5" height="16" rx="1.75" fill="url(#logoGrad2)" opacity="0.8"/>
+                <rect x="13" y="2" width="3.5" height="28" rx="1.75" fill="url(#logoGrad2)"/>
+                <rect x="19" y="6" width="3.5" height="20" rx="1.75" fill="url(#logoGrad2)" opacity="0.9"/>
+                <rect x="25" y="10" width="3.5" height="12" rx="1.75" fill="url(#logoGrad2)" opacity="0.75"/>
+                <rect x="31" y="14" width="3.5" height="5" rx="1.75" fill="url(#logoGrad2)" opacity="0.5"/>
+              </svg>
+            </div>
+            <span>Wordflow <span class="logo-ai">AI</span></span>
+          </a>
+          <p>AI Agents for Businesses Worldwide. 24/7 phone, WhatsApp, email & chat automation. Trusted in USA, UK, UAE, Australia & 50+ countries.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/about/">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="mailto:contact@wordflow.site">contact@wordflow.site</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Wordflow AI. All rights reserved. | 🌍 Serving 50+ Countries | 7-Day Free Trial on All Plans</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=7" defer></script>
+  <script>
+    window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='https://agent.wordflow.site/agent/aab0aae9/widget.js';document.body.appendChild(s);},2500);});
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  wordflow-web:
+    build: .
+    container_name: wordflow-web
+    restart: unless-stopped
+    ports:
+      - "3090:80"
+    networks:
+      - wordflow-net
+
+networks:
+  wordflow-net:
+    driver: bridge
